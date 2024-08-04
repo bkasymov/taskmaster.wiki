@@ -5,7 +5,7 @@ Taskmaster is a robust process supervisor and manager designed for UNIX-like ope
 ## Quick Navigation
 
 - [Installation Guide](./Installation-Guide)
-- [Configuration](./Configuration)
+- [Configuration](./Configuration-Guide)
 - [Usage](./Usage)
 - [FAQ](./FAQ)
 - [Troubleshooting](./Troubleshooting)
